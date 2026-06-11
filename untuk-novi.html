@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Kamu yang Istimewa 🌸</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{min-height:100vh;background:linear-gradient(135deg,#fff0f5 0%,#fce4ec 50%,#fff0f5 100%);display:flex;align-items:center;justify-content:center;padding:20px;font-family:'Quicksand',sans-serif;}
+.petals-bg{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0;}
+.petal{position:absolute;animation:fall linear infinite;opacity:0;}
+@keyframes fall{0%{opacity:0.9;transform:translateY(-40px) rotate(0deg);}100%{opacity:0;transform:translateY(110vh) rotate(420deg);}}
+.card{width:100%;max-width:420px;background:#fff8fa;border:2px solid #f4c0d1;border-radius:32px;padding:2.2rem 1.8rem 1.8rem;position:relative;overflow:hidden;z-index:1;box-shadow:0 8px 40px rgba(212,83,126,0.12);}
+.corner{position:absolute;font-size:26px;opacity:0.18;}
+.c1{top:14px;left:16px;transform:rotate(-18deg);}
+.c2{top:14px;right:16px;transform:rotate(18deg);}
+.c3{bottom:14px;left:16px;transform:rotate(12deg);}
+.c4{bottom:14px;right:16px;transform:rotate(-12deg);}
+.top-deco{display:flex;justify-content:center;gap:5px;margin-bottom:12px;}
+.top-deco span{font-size:22px;animation:sway 2s ease-in-out infinite;}
+.top-deco span:nth-child(2){animation-delay:.25s;}
+.top-deco span:nth-child(3){animation-delay:.5s;}
+.top-deco span:nth-child(4){animation-delay:.75s;}
+.top-deco span:nth-child(5){animation-delay:1s;}
+@keyframes sway{0%,100%{transform:rotate(-10deg) translateY(0);}50%{transform:rotate(10deg) translateY(-5px);}}
+.main-flower{text-align:center;font-size:60px;margin:6px 0 12px;animation:pulse 2.5s ease-in-out infinite;}
+@keyframes pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.12);}}
+.greeting{font-size:11px;letter-spacing:0.16em;color:#D4537E;text-align:center;text-transform:uppercase;margin-bottom:8px;font-weight:600;}
+.title{font-family:'Playfair Display',serif;font-size:23px;color:#72243E;text-align:center;line-height:1.45;margin-bottom:6px;}
+.title em{font-style:italic;color:#D4537E;}
+.divider{display:flex;align-items:center;gap:8px;margin:14px 0;}
+.divider-line{flex:1;height:1px;background:#f4c0d1;}
+.divider-icon{font-size:14px;}
+.msg-card{background:#fff;border:1.5px solid #f4c0d1;border-radius:20px;padding:1.4rem 1.5rem;margin-bottom:14px;}
+.msg{font-size:14px;color:#4B1528;line-height:2.1;text-align:center;}
+.msg .line{display:block;}
+.msg .gap{display:block;height:12px;}
+.msg .hl{color:#993556;font-weight:600;}
+.flower-strip{display:flex;justify-content:center;gap:6px;margin:12px 0;flex-wrap:wrap;}
+.fs{font-size:22px;animation:bounce2 1.8s ease-in-out infinite;}
+.fs:nth-child(1){animation-delay:0s;}
+.fs:nth-child(2){animation-delay:.2s;}
+.fs:nth-child(3){animation-delay:.4s;}
+.fs:nth-child(4){animation-delay:.6s;}
+.fs:nth-child(5){animation-delay:.8s;}
+.fs:nth-child(6){animation-delay:1s;}
+.fs:nth-child(7){animation-delay:1.2s;}
+.fs:nth-child(8){animation-delay:1.4s;}
+@keyframes bounce2{0%,100%{transform:translateY(0);}50%{transform:translateY(-7px);}}
+.hearts{display:flex;justify-content:center;gap:4px;margin:10px 0;}
+.h{font-size:17px;animation:hb 1.3s ease-in-out infinite;}
+.h:nth-child(1){animation-delay:0s;}
+.h:nth-child(2){animation-delay:.18s;}
+.h:nth-child(3){animation-delay:.36s;}
+.h:nth-child(4){animation-delay:.54s;}
+.h:nth-child(5){animation-delay:.72s;}
+.h:nth-child(6){animation-delay:.9s;}
+@keyframes hb{0%,100%{transform:scale(1);}50%{transform:scale(1.4);}}
+.from-box{background:#fbeaf0;border-radius:14px;padding:12px 16px;text-align:center;margin-bottom:16px;border:1px solid #f4c0d1;}
+.from{font-family:'Playfair Display',serif;font-style:italic;font-size:13.5px;color:#72243E;line-height:1.8;}
+.btn{width:100%;padding:13px;border:none;border-radius:20px;background:linear-gradient(135deg,#D4537E,#993556);color:#fff;font-family:'Quicksand',sans-serif;font-size:13px;font-weight:600;cursor:pointer;letter-spacing:0.06em;}
+.btn:hover{background:linear-gradient(135deg,#993556,#72243E);}
+.btn:active{transform:scale(0.98);}
+</style>
+</head>
+<body>
+
+<div class="petals-bg" id="pb"></div>
+
+<div class="card">
+  <div class="corner c1">🌸</div>
+  <div class="corner c2">🌷</div>
+  <div class="corner c3">🌺</div>
+  <div class="corner c4">💐</div>
+
+  <div class="top-deco">
+    <span>🌸</span><span>🌷</span><span>🌺</span><span>🌼</span><span>🌸</span>
+  </div>
+
+  <div class="main-flower">🌹</div>
+
+  <div class="greeting">untuk kamu yang istimewa</div>
+  <div class="title">Semangat menjalani harimu,<br><em>Sayangku ❤️</em></div>
+
+  <div class="divider">
+    <div class="divider-line"></div>
+    <div class="divider-icon">🌸</div>
+    <div class="divider-line"></div>
+  </div>
+
+  <div class="msg-card">
+    <div class="msg">
+      <span class="line">Semangat menjalani hari dan pekerjaannya ya.</span>
+      <span class="line">Semoga semua urusanmu dimudahkan,</span>
+      <span class="line">diberi <span class="hl">kesehatan</span>, <span class="hl">kelancaran</span>,</span>
+      <span class="line">dan <span class="hl">hati yang tenang</span> dalam menghadapi</span>
+      <span class="line">apa pun hari ini.</span>
+      <span class="gap"></span>
+      <span class="line">Semoga setiap langkahmu membawa kebaikan,</span>
+      <span class="line"><span class="hl">rezekimu dilancarkan</span>,</span>
+      <span class="line">dan semua usaha yang kamu lakukan</span>
+      <span class="line">membuahkan <span class="hl">hasil yang terbaik</span>.</span>
+      <span class="gap"></span>
+      <span class="line">Jangan lupa istirahat dan jaga diri.</span>
+      <span class="line">Aku selalu <span class="hl">mendoakan yang terbaik</span> untukmu. ❤️</span>
+    </div>
+  </div>
+
+  <div class="flower-strip">
+    <span class="fs">🌸</span>
+    <span class="fs">🌷</span>
+    <span class="fs">🌺</span>
+    <span class="fs">🌻</span>
+    <span class="fs">🌹</span>
+    <span class="fs">🌼</span>
+    <span class="fs">💐</span>
+    <span class="fs">🌸</span>
+  </div>
+
+  <div class="hearts">
+    <span class="h">💗</span>
+    <span class="h">💕</span>
+    <span class="h">💖</span>
+    <span class="h">💝</span>
+    <span class="h">💕</span>
+    <span class="h">💗</span>
+  </div>
+
+  <div class="from-box">
+    <div class="from">
+      Dengan sepenuh doa dan cinta,<br>
+      dari seseorang yang selalu ada untukmu 🌸
+    </div>
+  </div>
+
+  <button class="btn" onclick="hujanBunga()">Hujan bunga untuk kamu 🌸</button>
+</div>
+
+<script>
+const petals=['🌸','🌷','🌺','🌼','🌹','💮','🌸','🌷','🌻','💐'];
+function buatPetal(){
+  const bg=document.getElementById('pb');
+  const el=document.createElement('div');
+  el.className='petal';
+  el.textContent=petals[Math.floor(Math.random()*petals.length)];
+  el.style.left=Math.random()*95+'%';
+  el.style.fontSize=(14+Math.random()*18)+'px';
+  el.style.animationDuration=(3.5+Math.random()*4.5)+'s';
+  el.style.animationDelay=(Math.random()*2)+'s';
+  bg.appendChild(el);
+  setTimeout(()=>el.remove(),10000);
+}
+function hujanBunga(){
+  let n=0;
+  const iv=setInterval(()=>{buatPetal();n++;if(n>40)clearInterval(iv);},100);
+}
+hujanBunga();
+setTimeout(hujanBunga,3500);
+setTimeout(hujanBunga,8000);
+</script>
+</body>
+</html>
